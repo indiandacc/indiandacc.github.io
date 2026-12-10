@@ -1,0 +1,10 @@
+{"bucket_minutes":60,"grid_km":5.0,"kind":"stationary","lat":10.76806,"lon":76.65274,"n":19,"pm1":4.6,"pm10":4.9,"pm25":4.9,"sensor":"station","time":"2026-07-22T14:00:00Z"}
+{"bucket_minutes":60,"grid_km":5.0,"kind":"stationary","lat":10.76806,"lon":76.65274,"n":58,"pm1":3.9,"pm10":4.2,"pm25":4.2,"sensor":"station","time":"2026-07-22T15:00:00Z"}
+{"bucket_minutes":60,"grid_km":5.0,"kind":"stationary","lat":10.76806,"lon":76.65274,"n":50,"pm1":3.6,"pm10":3.8,"pm25":3.8,"sensor":"station","time":"2026-07-22T16:00:00Z"}
+{"bucket_minutes":60,"grid_km":5.0,"kind":"stationary","lat":10.76806,"lon":76.65274,"n":50,"pm1":3.1,"pm10":3.3,"pm25":3.3,"sensor":"station","time":"2026-07-22T17:00:00Z"}
+{"bucket_minutes":60,"grid_km":5.0,"kind":"stationary","lat":10.76806,"lon":76.65274,"n":56,"pm1":2.8,"pm10":2.9,"pm25":2.9,"sensor":"station","time":"2026-07-22T18:00:00Z"}
+{"bucket_minutes":60,"grid_km":5.0,"kind":"stationary","lat":10.76806,"lon":76.65274,"n":60,"pm1":2.8,"pm10":3.0,"pm25":3.0,"sensor":"station","time":"2026-07-22T19:00:00Z"}
+{"bucket_minutes":60,"grid_km":5.0,"kind":"stationary","lat":10.76806,"lon":76.65274,"n":60,"pm1":3.8,"pm10":4.0,"pm25":4.0,"sensor":"station","time":"2026-07-22T20:00:00Z"}
+{"bucket_minutes":60,"grid_km":5.0,"kind":"stationary","lat":10.76806,"lon":76.65274,"n":58,"pm1":4.3,"pm10":4.6,"pm25":4.5,"sensor":"station","time":"2026-07-22T21:00:00Z"}
+{"bucket_minutes":60,"grid_km":5.0,"kind":"stationary","lat":10.76806,"lon":76.65274,"n":58,"pm1":5.5,"pm10":5.8,"pm25":5.8,"sensor":"station","time":"2026-07-22T22:00:00Z"}
+{"bucket_minutes":60,"grid_km":5.0,"kind":"stationary","lat":10.76806,"lon":76.65274,"n":60,"pm1":5.3,"pm10":5.7,"pm25":5.7,"sensor":"station","time":"2026-07-22T23:00:00Z"}

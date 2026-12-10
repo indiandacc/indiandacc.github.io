@@ -1,0 +1,12 @@
+{"bucket_minutes":60,"grid_km":5.0,"kind":"stationary","lat":10.76806,"lon":76.65274,"n":23,"pm1":7.4,"pm10":7.8,"pm25":7.8,"sensor":"station","time":"2026-08-19T12:00:00Z"}
+{"bucket_minutes":60,"grid_km":5.0,"kind":"stationary","lat":10.76806,"lon":76.65274,"n":57,"pm1":7.7,"pm10":8.1,"pm25":8.1,"sensor":"station","time":"2026-08-19T13:00:00Z"}
+{"bucket_minutes":60,"grid_km":5.0,"kind":"stationary","lat":10.76806,"lon":76.65274,"n":54,"pm1":7.8,"pm10":8.3,"pm25":8.3,"sensor":"station","time":"2026-08-19T14:00:00Z"}
+{"bucket_minutes":60,"grid_km":5.0,"kind":"stationary","lat":10.76806,"lon":76.65274,"n":60,"pm1":6.9,"pm10":7.3,"pm25":7.3,"sensor":"station","time":"2026-08-19T15:00:00Z"}
+{"bucket_minutes":60,"grid_km":5.0,"kind":"stationary","lat":10.76806,"lon":76.65274,"n":57,"pm1":5.9,"pm10":6.3,"pm25":6.3,"sensor":"station","time":"2026-08-19T16:00:00Z"}
+{"bucket_minutes":60,"grid_km":5.0,"kind":"stationary","lat":10.76806,"lon":76.65274,"n":51,"pm1":5.1,"pm10":5.5,"pm25":5.5,"sensor":"station","time":"2026-08-19T17:00:00Z"}
+{"bucket_minutes":60,"grid_km":5.0,"kind":"stationary","lat":10.76806,"lon":76.65274,"n":60,"pm1":4.4,"pm10":5.0,"pm25":4.8,"sensor":"station","time":"2026-08-19T18:00:00Z"}
+{"bucket_minutes":60,"grid_km":5.0,"kind":"stationary","lat":10.76806,"lon":76.65274,"n":60,"pm1":4.0,"pm10":4.8,"pm25":4.5,"sensor":"station","time":"2026-08-19T19:00:00Z"}
+{"bucket_minutes":60,"grid_km":5.0,"kind":"stationary","lat":10.76806,"lon":76.65274,"n":60,"pm1":3.7,"pm10":4.7,"pm25":4.2,"sensor":"station","time":"2026-08-19T20:00:00Z"}
+{"bucket_minutes":60,"grid_km":5.0,"kind":"stationary","lat":10.76806,"lon":76.65274,"n":60,"pm1":3.5,"pm10":4.6,"pm25":4.1,"sensor":"station","time":"2026-08-19T21:00:00Z"}
+{"bucket_minutes":60,"grid_km":5.0,"kind":"stationary","lat":10.76806,"lon":76.65274,"n":60,"pm1":3.7,"pm10":4.9,"pm25":4.4,"sensor":"station","time":"2026-08-19T22:00:00Z"}
+{"bucket_minutes":60,"grid_km":5.0,"kind":"stationary","lat":10.76806,"lon":76.65274,"n":60,"pm1":3.5,"pm10":4.5,"pm25":4.0,"sensor":"station","time":"2026-08-19T23:00:00Z"}
