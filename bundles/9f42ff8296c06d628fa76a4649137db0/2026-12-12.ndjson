@@ -1,1 +1,2 @@
 {"bucket_minutes":60,"grid_km":5.0,"kind":"stationary","lat":10.76806,"lon":76.65274,"n":60,"pm1":43.3,"pm10":47.3,"pm25":46.5,"sensor":"station","time":"2026-12-12T00:00:00Z"}
+{"bucket_minutes":60,"grid_km":5.0,"kind":"stationary","lat":10.76806,"lon":76.65274,"n":60,"pm1":44.5,"pm10":48.3,"pm25":47.6,"sensor":"station","time":"2026-12-12T01:00:00Z"}
