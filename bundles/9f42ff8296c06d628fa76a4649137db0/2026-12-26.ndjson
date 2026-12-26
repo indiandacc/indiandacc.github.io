@@ -20,3 +20,4 @@
 {"bucket_minutes":60,"grid_km":5.0,"kind":"stationary","lat":10.76806,"lon":76.65274,"n":60,"pm1":31.1,"pm10":32.9,"pm25":32.9,"sensor":"station","time":"2026-12-26T19:00:00Z"}
 {"bucket_minutes":60,"grid_km":5.0,"kind":"stationary","lat":10.76806,"lon":76.65274,"n":60,"pm1":28.9,"pm10":30.6,"pm25":30.6,"sensor":"station","time":"2026-12-26T20:00:00Z"}
 {"bucket_minutes":60,"grid_km":5.0,"kind":"stationary","lat":10.76806,"lon":76.65274,"n":60,"pm1":32.6,"pm10":34.5,"pm25":34.5,"sensor":"station","time":"2026-12-26T21:00:00Z"}
+{"bucket_minutes":60,"grid_km":5.0,"kind":"stationary","lat":10.76806,"lon":76.65274,"n":60,"pm1":40.8,"pm10":43.2,"pm25":43.2,"sensor":"station","time":"2026-12-26T22:00:00Z"}
